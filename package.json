@@ -1,0 +1,1 @@
+{"description":"VLESS + WebSocket front layer for NovaDeploy (fixed port 3000)","engines":{"node":"20.x"},"name":"novadeploy-xray","private":true,"scripts":{"build":"node download-xray.js","start":"node server.js"},"version":"1.0.0"}
